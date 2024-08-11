@@ -26,7 +26,7 @@ implementation(group = "com.github.short-framework", name = "short-core", versio
 ### Groovy
 Copy this dependency into your `build.gradle` file:
 ```
-implementation 'org.codehaus.groovy:groovy-all:2.4.15'
+implementation 'com.github.short-framework:short-core:0.9.+'
 ```
 
 # Example
