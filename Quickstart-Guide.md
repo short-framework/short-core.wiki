@@ -6,11 +6,13 @@ To start developing a web application using the SHORT framework first, choose th
 ## Maven
 Add SHORT into an existing project using Maven?
 Copy this dependency into your `pom.xml` file:
+```
     <dependency>
         <groupId>com.github.short-framework</groupId>
         <artifactId>short-core</artifactId>
         <version>0.9.+</version>
    </dependency>
+```
 
 ## Gradle
 Add SHORT into an existing project using Gradle?
